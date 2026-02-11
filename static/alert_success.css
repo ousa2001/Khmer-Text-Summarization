@@ -1,0 +1,38 @@
+/* Base style for alert */
+.alert-success {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #003366;
+  color: #ffffff;
+  padding: 15px 25px;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-family: 'Hanuman', sans-serif;
+  display: none; /* hidden by default */
+  opacity: 0;
+  transform: translateX(100%);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  z-index: 9999;
+}
+
+/* Fly-in animation */
+.alert-success.show {
+  display: block;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Close button */
+.closebtn {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  color: #155724;
+}
+.closebtn:hover {
+  color: #000;
+}
